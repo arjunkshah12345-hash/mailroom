@@ -1,0 +1,28 @@
+{
+  "name": "mailroom",
+  "version": "0.1.0",
+  "description": "Open-source, self-hostable email API. Drop-in compatible with the Resend SDK.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "cli": "bun src/cli.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "hono": "^4.6.0",
+    "nodemailer": "^6.9.16",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/nodemailer": "^6.4.17",
+    "@types/smtp-server": "^3.5.10",
+    "mailauth": "^8.2.0",
+    "resend": "^6.42.0",
+    "smtp-server": "^3.13.6",
+    "typescript": "^5.6.0"
+  }
+}
