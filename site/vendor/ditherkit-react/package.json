@@ -1,0 +1,26 @@
+{
+  "name": "@ditherkit/react",
+  "version": "0.0.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    },
+    "./dither.worker": {
+      "types": "./dist/dither.worker.d.mts",
+      "import": "./dist/dither.worker.mjs"
+    }
+  },
+  "main": "./dist/index.mjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "peerDependencies": {
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "dependencies": {
+    "@ditherkit/core": "file:../ditherkit-core"
+  },
+  "license": "MIT"
+}
