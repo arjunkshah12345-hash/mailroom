@@ -172,7 +172,7 @@ export function dashboardRoutes({ db, cfg, resolveTxt }: { db: Database; cfg: Co
           </div>
           <div class="card"><ul class="timeline">
             ${events.map((ev) => html`<li><time>${ev.created_at.replace("T", " ").slice(0, 19)}</time><span>${pill(ev.type.replace("email.", ""))}</span>
-              ${ev.data_json !== "{}" ? html`<span class="mono" style="color:var(--dim)">${ev.data_json.slice(0, 160)}</span>` : ""}</li>`)}
+              ${ev.data_json !== "{}" ? html`<span class="mono data">${ev.data_json.slice(0, 160)}</span>` : ""}</li>`)}
             ${events.length ? "" : html`<li><span style="color:var(--dim)">Waiting for the worker…</span></li>`}
           </ul></div>
         </div>
