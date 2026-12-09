@@ -37,7 +37,9 @@ button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line
 .secret{border:1px solid #1f4d3a;background:#0d1f17;border-radius:10px;padding:14px 16px;margin-bottom:18px}
 .secret code{display:block;margin-top:8px;word-break:break-all}
 .timeline{list-style:none;padding:0;margin:0}.timeline li{display:flex;gap:12px;padding:7px 0;border-bottom:1px dashed var(--line)}
-.timeline li:last-child{border:0}.timeline time{color:var(--dim);min-width:180px}
+.timeline li:last-child{border:0}.timeline time{color:var(--dim);min-width:180px;flex:none}
+.timeline .data{min-width:0;flex:1;overflow-wrap:anywhere;color:var(--dim)}
+.grid2>*{min-width:0}
 iframe.preview{width:100%;height:520px;border:1px solid var(--line);border-radius:10px;background:#fff}
 pre{white-space:pre-wrap;word-break:break-all;background:#0c0c0e;border:1px solid var(--line);border-radius:10px;padding:14px;max-height:420px;overflow:auto}
 .empty{border:1px dashed var(--line);border-radius:10px;padding:40px;text-align:center;color:var(--dim)}
