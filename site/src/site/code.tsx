@@ -3,11 +3,11 @@ import { cn } from "@/lib/utils";
 
 const RULES: [RegExp, string][] = [
   [/^(\/\/.*|#.*)/, "text-ascii-comment"],
-  [/^("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|`(?:[^`\\]|\\.)*`)/, "text-[#ffb27a]"],
-  [/^\b(import|from|const|await|new|export|async|function|return|if|curl|bun|git|cd|docker|compose|up)\b/, "text-signal-2"],
-  [/^\b(true|false|null|\d+)\b/, "text-[#7fd6c2]"],
-  [/^(-[A-Za-z-]+)/, "text-[#7fd6c2]"],
-  [/^([A-Z_]{3,}(?==))/, "text-signal"],
+  [/^("(?:[^"\\]|\\.)*"|'(?:[^'\\]|\\.)*'|`(?:[^`\\]|\\.)*`)/, "text-white"],
+  [/^\b(import|from|const|await|new|export|async|function|return|if|curl|bun|git|cd|docker|compose|up)\b/, "text-white/45"],
+  [/^\b(true|false|null|\d+)\b/, "text-white/70"],
+  [/^(-[A-Za-z-]+)/, "text-white/70"],
+  [/^([A-Z_]{3,}(?==))/, "text-white"],
 ];
 
 function highlightLine(line: string): ReactNode[] {
@@ -51,7 +51,7 @@ export function Code({ code, className, diff = false }: { code: string; classNam
             key={i}
             className={cn(
               "px-5",
-              sign === "+" && "bg-signal/10 shadow-[inset_2px_0_0_var(--signal)]",
+              sign === "+" && "bg-white/[0.07] shadow-[inset_2px_0_0_#fff]",
               sign === "-" && "bg-white/[0.03] text-foreground/40 line-through decoration-white/20",
             )}
           >
